@@ -1,4 +1,4 @@
-![Haozheng (Wade) Wang — Machine learning and software engineering in Ottawa](assets/board.svg)
+![Haozheng (Wade) Wang — Machine learning and software engineering in Ottawa](assets/wade-wang.svg)
 
 [Portfolio](https://calmxwang.github.io/) · [LinkedIn](https://www.linkedin.com/in/wade-wang-/) · [Email](mailto:hwang137@uottawa.ca)
 
