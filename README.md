@@ -1,23 +1,24 @@
-![Haozheng (Wade) Wang — Ottawa, Canada. Computer vision, software engineering and security.](assets/board.svg)
+![Haozheng (Wade) Wang — Machine learning and software engineering in Ottawa](assets/board.svg)
 
-[Portfolio](https://calmxwang.github.io/) · [LinkedIn](https://www.linkedin.com/in/wade-wang-/) · [All repositories](https://github.com/CalmXwang?tab=repositories)
+[Portfolio](https://calmxwang.github.io/) · [LinkedIn](https://www.linkedin.com/in/wade-wang-/) · [Email](mailto:hwang137@uottawa.ca)
 
-I'm an MEng student in Electrical and Computer Engineering at the University of Ottawa. I work with Python, OpenCV and MATLAB to study how machines track movement and recognize objects.
+I'm Wade, an MEng student in Electrical and Computer Engineering at the University of Ottawa. I work on machine learning and software engineering. I like comparing models on the same task, inspecting where they fail and building small tools so others can repeat the experiment.
 
-### [Human motion tracking](https://github.com/CalmXwang/human-motion-tracking)
+I’m interested in roles in **applied AI, machine learning and software development**. My work also covers computer vision, streaming data and security.
 
-Five trackers start with the same box around a cyclist. Watch what happens as the rider approaches the camera and turns away. The amber boxes show the baselines and the teal boxes show the two improved trackers.
+### Explore my work
 
-[![Synchronized comparison of five tracking algorithms on a cyclist](https://raw.githubusercontent.com/CalmXwang/human-motion-tracking/main/assets/tracker-comparison.gif)](https://github.com/CalmXwang/human-motion-tracking#quick-start)
+| Area | Projects |
+| --- | --- |
+| Deep learning | [JAX vs. PyTorch](https://github.com/CalmXwang/mnist-framework-benchmark) · [Hardhat detection](https://github.com/CalmXwang/Yolo-object-detection) |
+| Computer vision | [Human motion tracking](https://github.com/CalmXwang/human-motion-tracking) · [Part recognition & pose](https://github.com/CalmXwang/machine-vision-challenge) · [Camera geometry & depth](https://github.com/CalmXwang/camera-depth-simulator) |
+| Learning algorithms | [Learning a path in GridWorld](https://github.com/CalmXwang/gridworld-rl) · [Machine learning lab](https://github.com/CalmXwang/machine-learning-lab) |
+| Data and security | [Learning from a changing stream](https://github.com/CalmXwang/dns-stream-classification) · [Security control mapping](https://github.com/CalmXwang/cybersecurity-threat-mapping) |
+| Software design | [Restaurant rating system](https://github.com/CalmXwang/RestaurantRatingSystem) |
 
-### [Machine vision challenge](https://github.com/CalmXwang/machine-vision-challenge)
+### Background
 
-I used the corner markers and white stripes on a board to convert pixel positions into centimetres. The MATLAB function fits five shapes and estimates the position and angle of each part.
+- **University of Ottawa** — Master of Engineering in Electrical and Computer Engineering, in progress
+- **Kwantlen Polytechnic University** — Bachelor of Information Technology
 
-[![Six parts in the original scene, the colour masks and the fitted shapes](https://raw.githubusercontent.com/CalmXwang/machine-vision-challenge/main/assets/im08-stages.png)](https://github.com/CalmXwang/machine-vision-challenge#run-one-image)
-
-### More projects
-
-- [Security control mapping](https://github.com/CalmXwang/cybersecurity-threat-mapping) · Compare ways to match MITRE ATT&amp;CK techniques to NIST security controls.
-- [Hardhat detection](https://github.com/CalmXwang/Yolo-object-detection) · Train a YOLOv8 detector and review its predictions on construction footage.
-- [Restaurant rating system](https://github.com/CalmXwang/RestaurantRatingSystem) · Explore the design of an Android review app and its web dashboard.
+I use Python, PyTorch, JAX, OpenCV and MATLAB for experiments, and Java, SQL, Git and Linux for software projects.

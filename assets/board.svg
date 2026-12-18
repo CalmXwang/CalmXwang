@@ -1,29 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="200" viewBox="0 0 1080 200" role="img" aria-labelledby="title desc">
-  <title id="title">Haozheng (Wade) Wang</title>
-  <desc id="desc">Computer vision, software engineering and security. The five geometric parts from the machine vision challenge appear on a calibration grid.</desc>
-  <defs>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M0 24V0H24" fill="none" stroke="#204354" stroke-width="1.2"/>
-    </pattern>
-    <linearGradient id="fade"><stop stop-color="#081e2d"/><stop offset="1" stop-color="#081e2d" stop-opacity="0"/></linearGradient>
-    <rect id="cell" width="21" height="21" rx="3"/>
-  </defs>
-  <rect width="1080" height="200" rx="15" fill="#081e2d"/>
-  <rect x="558" width="522" height="200" rx="15" fill="url(#grid)"/>
-  <rect x="558" width="160" height="200" fill="url(#fade)"/>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="42" y="53" fill="#5be4cf" font-size="17" font-weight="600" letter-spacing="3">OTTAWA, CANADA</text>
-    <text x="39" y="116" font-size="52" font-weight="700" letter-spacing="-1.3" fill="#f7fcff">Haozheng (Wade) Wang</text>
-    <text x="42" y="159" font-size="23" fill="#c1d9e4">Computer vision  ·  Software engineering  ·  Security</text>
-  </g>
-  <g fill="#51dfc8">
-    <g transform="translate(721 49)"><use href="#cell"/><use href="#cell" y="24"/><use href="#cell" y="48"/><use href="#cell" x="24" y="48"/></g>
-    <g transform="translate(792 132) rotate(-35)"><use href="#cell"/><use href="#cell" x="24"/><use href="#cell" x="48"/><use href="#cell" x="72"/></g>
-  </g>
-  <g transform="translate(792 132) rotate(-35)" stroke="#e4ffff" stroke-width="2" fill="none">
-    <path d="M7 -6H-6V5 M86 -6H99V5 M7 27H-6V16 M86 27H99V16"/>
-  </g>
-  <g transform="translate(914 40)" fill="#ffb84c"><use href="#cell"/><use href="#cell" x="24"/><use href="#cell" x="48"/><use href="#cell" x="24" y="24"/></g>
-  <g transform="translate(897 121)" fill="#ff847b"><use href="#cell"/><use href="#cell" x="24"/><use href="#cell" y="24"/><use href="#cell" x="24" y="24"/></g>
-  <g transform="translate(972 97)" fill="#ffb84c"><use href="#cell" x="24"/><use href="#cell" x="48"/><use href="#cell" y="24"/><use href="#cell" x="24" y="24"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="288" viewBox="0 0 1080 288" role="img" aria-labelledby="title">
+<title id="title">Haozheng (Wade) Wang · Machine learning and software engineering · Ottawa</title>
+<rect width="1080" height="288" rx="18" fill="#f1f4ff"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#101d39">
+<text x="52" y="70" fill="#2649cb" font-weight="600" letter-spacing="3" font-size="17">HAOZHENG WANG   /   OTTAWA, CANADA</text>
+<text x="46" y="167" font-size="91" letter-spacing="-5" font-weight="700">Wade<tspan dx="20" fill="#254ad8" font-family="Georgia,serif" font-weight="400" font-style="italic">Wang.</tspan></text>
+<text x="52" y="228" font-size="27">Machine learning &amp; software engineering</text>
+</g>
+<g transform="translate(697 -23) scale(.56)"><g stroke="#4365dc" opacity=".38" stroke-width=".95" fill="none"><ellipse cx="300" cy="300" rx="276" ry="116.0" transform="rotate(-54.00 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="117.3" transform="rotate(-51.25 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="118.6" transform="rotate(-48.50 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="119.9" transform="rotate(-45.75 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="121.2" transform="rotate(-43.00 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="122.5" transform="rotate(-40.25 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="123.8" transform="rotate(-37.50 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="125.1" transform="rotate(-34.75 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="126.4" transform="rotate(-32.00 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="127.7" transform="rotate(-29.25 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="129.0" transform="rotate(-26.50 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="130.3" transform="rotate(-23.75 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="131.6" transform="rotate(-21.00 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="132.9" transform="rotate(-18.25 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="134.2" transform="rotate(-15.50 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="135.5" transform="rotate(-12.75 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="136.8" transform="rotate(-10.00 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="138.1" transform="rotate(-7.25 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="139.4" transform="rotate(-4.50 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="140.7" transform="rotate(-1.75 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="142.0" transform="rotate(1.00 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="143.3" transform="rotate(3.75 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="144.6" transform="rotate(6.50 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="145.9" transform="rotate(9.25 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="147.2" transform="rotate(12.00 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="148.5" transform="rotate(14.75 300 300)"/><ellipse cx="300" cy="300" rx="276" ry="149.8" transform="rotate(17.50 300 300)"/></g>
+<g transform="translate(124 164)"><path fill="#365eff" d="M0 0H60L108 191 80 276Z"/>
+<path fill="#1538b9" d="M80 276 149 44H196L136 276Z"/>
+<path fill="#527bff" d="M149 44H204L271 276H215Z"/>
+<path fill="#203fcf" d="M215 276 292 0H352L271 276Z"/></g>
+<circle cx="110" cy="116" r="8" fill="#2344d8"/><circle cx="514" cy="437" r="6" fill="#2344d8"/></g></svg>
